@@ -1,6 +1,6 @@
 Welcome to the discourse-air wiki!
 
-Get Started
+## Get Started
 
 Read through this [documentation](https://meta.discourse.org/t/designers-guide-to-getting-started-with-themes-in-discourse/152002) on how to setup a developer environment to test changes to the theme locally. You need to update the enrollment of the API keys to the following
 
